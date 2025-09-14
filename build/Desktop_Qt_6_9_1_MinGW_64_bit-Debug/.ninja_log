@@ -1,0 +1,8 @@
+# ninja log v6
+2	139	7794069096161446	HelloCMake_autogen/timestamp	6a914fde41411860
+2	139	7794069096161446	HelloCMake_autogen/mocs_compilation.cpp	6a914fde41411860
+2	139	7794069096161446	D:/code/Qt_Project/Bai1_Qmake_CMake_QtCore/Ex2/HelloCMake/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/HelloCMake_autogen/timestamp	6a914fde41411860
+2	139	7794069096161446	D:/code/Qt_Project/Bai1_Qmake_CMake_QtCore/Ex2/HelloCMake/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/HelloCMake_autogen/mocs_compilation.cpp	6a914fde41411860
+140	187	7794069096598458	CMakeFiles/HelloCMake.dir/HelloCMake_autogen/mocs_compilation.cpp.obj	c4bcfb97b1a63dd6
+143	1629	7794069096628464	CMakeFiles/HelloCMake.dir/main.cpp.obj	5c7cf9f40edf99d5
+1631	1746	7794069111499544	HelloCMake.exe	2888673bb40fe0fd
